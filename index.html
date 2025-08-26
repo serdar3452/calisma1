@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duygusal Salınım Terapisi Eğitim Programı - Profesyonel Sertifikasyon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .module-card { border-left: 4px solid #8B5CF6; }
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+        .accordion-content.active { max-height: 1000px; }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-purple-700"><span role="img" aria-label="Mezuniyet kepi">🎓</span> DST Eğitim Akademisi</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#program" class="text-gray-700 hover:text-purple-600 transition">Program</a>
+                    <a href="#moduller" class="text-gray-700 hover:text-purple-600 transition">Modüller</a>
+                    <a href="#egitmenler" class="text-gray-700 hover:text-purple-600 transition">Eğitmenler</a>
+                    <a href="#fiyatlar" class="text-gray-700 hover:text-purple-600 transition">Fiyatlar</a>
+                    <a href="#basvuru" class="bg-purple-600 text-white px-6 py-2 rounded-full hover:bg-purple-700 transition">Başvuru</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white pt-24 pb-16">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">Duygusal Salınım Terapisi<br><span class="text-yellow-300">Profesyonel Eğitim Programı</span></h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-4xl mx-auto">
+                Türkiye'nin ilk ve tek kapsamlı Duygusal Salınım Terapisi eğitim programı.
+                Uluslararası standartlarda sertifikasyon ve sürekli mentörlük desteği.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+                <a href="#basvuru" class="bg-yellow-400 text-purple-900 px-8 py-4 rounded-full text-lg font-semibold hover:bg-yellow-300 transition">
+                    <span role="img" aria-label="Parlayan yıldız">🌟</span> Erken Kayıt Avantajı (%20 İndirim)
+                </a>
+                <a href="#program" class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-purple-700 transition">
+                    Program Detayları
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Overview -->
+    <section id="program" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Eğitim Programı Genel Bakış</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    40 saatlik yoğun eğitim programı ile Duygusal Salınım Terapisi uzmanı olun
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="text-center">
+                    <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl" role="img" aria-label="Kitap yığını">📚</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">40 Saat Eğitim</h3>
+                    <p class="text-gray-600">Teorik ve pratik uygulamaları içeren kapsamlı program</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl" role="img" aria-label="Hedef tahtası">🎯</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">6 Ana Modül</h3>
+                    <p class="text-gray-600">Temellerden ileri tekniklere kadar sistematik öğrenme</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl" role="img" aria-label="İnsan silüetleri">👥</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Canlı Uygulama</h3>
+                    <p class="text-gray-600">Gerçek vaka çalışmaları ve süpervizyon seansları</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl" role="img" aria-label="Kupa">🏆</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Sertifikasyon</h3>
+                    <p class="text-gray-600">Uluslararası geçerliliği olan profesyonel sertifika</p>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-purple-100 to-blue-100 rounded-2xl p-8">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4"><span role="img" aria-label="Hedef tahtası">🎯</span> Kimler Katılabilir?</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold text-gray-800 mb-3"><span role="img" aria-label="Onay işareti">✅</span> Uygun Meslek Grupları:</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Psikologlar ve Psikoloji öğrencileri</li>
+                            <li>• Psikiyatristler ve Tıp doktorları</li>
+                            <li>• Sosyal hizmet uzmanları</li>
+                            <li>• Psikolojik danışmanlar</li>
+                            <li>• Yaşam koçları ve terapistler</li>
+                            <li>• Sağlık alanında çalışan profesyoneller</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-800 mb-3"><span role="img" aria-label="Pano">📋</span> Ön Koşullar:</h4>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Lisans düzeyinde psikoloji/tıp eğitimi</li>
+                            <li>• En az 2 yıl klinik deneyim (önerilen)</li>
+                            <li>• Temel psikoterapi bilgisi</li>
+                            <li>• Kişisel terapi deneyimi (önerilen)</li>
+                            <li>• Etik kurallara bağlılık</li>
+                            <li>• Sürekli öğrenme motivasyonu</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Modules -->
+    <section id="moduller" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Detaylı Eğitim Modülleri</h2>
+                <p class="text-xl text-gray-600">Her modülün kapsamlı içeriği ve öğrenme hedefleri</p>
+            </div>
+
+            <!-- Module 1 -->
+            <div class="bg-white rounded-xl shadow-lg mb-8 overflow-hidden">
+                <div class="module-card p-6 cursor-pointer">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Modül 1: Teorik Temeller ve Nörobiyoloji</h3>
+                            <p class="text-gray-600">Duygusal salınım terapisinin bilimsel temelleri (8 saat)</p>
+                        </div>
+                        <div class="text-2xl text-purple-600" id="icon1">+</div>
+                    </div>
+                </div>
+                <div class="accordion-content px-6 pb-6" id="module1">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold text-purple-700 mb-4"><span role="img" aria-label="Kitap yığını">📚</span> Konu Başlıkları</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Duygusal salınım terapisinin tarihçesi ve gelişimi</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Travma nörobiyolojisi ve beyin yapıları</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Bastırılmış duyguların fizyolojik etkileri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Katartik süreçlerin nörolojik temelleri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Polivagal teori ve otonomik sinir sistemi</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Duygusal düzenleme mekanizmaları</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-green-700 mb-4"><span role="img" aria-label="Hedef tahtası">🎯</span> Öğrenme Hedefleri</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Travmanın beyin üzerindeki etkilerini anlama</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Duygusal blokajların oluşum sürecini kavrama</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Nörobiyolojik temelleri klinik pratiğe entegre etme</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Güvenli katartik süreçleri tasarlama</li>
+                            </ul>
+
+                            <h4 class="text-xl font-semibold text-blue-700 mb-4 mt-6"><span role="img" aria-label="Mikroskop">🔬</span> Pratik Uygulamalar</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li>• Beyin modellemesi ve görselleştirme</li>
+                                <li>• Vaka analizi ve nörobiyolojik değerlendirme</li>
+                                <li>• Sinir sistemi aktivasyon egzersizleri</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 2 -->
+            <div class="bg-white rounded-xl shadow-lg mb-8 overflow-hidden">
+                <div class="module-card p-6 cursor-pointer">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Modül 2: Değerlendirme ve Tanı Süreçleri</h3>
+                            <p class="text-gray-600">Hasta değerlendirmesi ve terapi planlaması (6 saat)</p>
+                        </div>
+                        <div class="text-2xl text-purple-600" id="icon2">+</div>
+                    </div>
+                </div>
+                <div class="accordion-content px-6 pb-6" id="module2">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold text-purple-700 mb-4"><span role="img" aria-label="Kitap yığını">📚</span> Konu Başlıkları</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Kapsamlı psikososyal değerlendirme teknikleri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Travma geçmişi ve duygusal blokaj tespiti</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Kontraendikasyonlar ve risk faktörleri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Bireyselleştirilmiş terapi planı oluşturma</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Hedef belirleme ve süreç takibi</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Standardize değerlendirme araçları</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-green-700 mb-4"><span role="img" aria-label="Hedef tahtası">🎯</span> Öğrenme Hedefleri</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Etkili değerlendirme görüşmesi yapabilme</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Risk faktörlerini doğru tespit etme</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Kişiselleştirilmiş terapi planı hazırlama</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> İlerleme takibi ve değerlendirme</li>
+                            </ul>
+
+                            <h4 class="text-xl font-semibold text-blue-700 mb-4 mt-6"><span role="img" aria-label="Mikroskop">🔬</span> Pratik Uygulamalar</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li>• Rol oyunu ile değerlendirme görüşmeleri</li>
+                                <li>• Gerçek vaka çalışmaları</li>
+                                <li>• Değerlendirme formları ve araçları kullanımı</li>
+                                <li>• Terapi planı hazırlama workshop'u</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 3 -->
+            <div class="bg-white rounded-xl shadow-lg mb-8 overflow-hidden">
+                <div class="module-card p-6 cursor-pointer">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Modül 3: Somatik Teknikler ve Beden Çalışması</h3>
+                            <p class="text-gray-600">Beden odaklı müdahale teknikleri (8 saat)</p>
+                        </div>
+                        <div class="text-2xl text-purple-600" id="icon3">+</div>
+                    </div>
+                </div>
+                <div class="accordion-content px-6 pb-6" id="module3">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold text-purple-700 mb-4"><span role="img" aria-label="Kitap yığını">📚</span> Konu Başlıkları</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Somatik psikoterapi prensipleri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Beden farkındalığı ve grounding teknikleri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Nefes çalışması ve pranayama</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Kas gerginliği ve salınım teknikleri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Dokunma ve fiziksel temas protokolleri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Hareket ve dans terapisi entegrasyonu</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-green-700 mb-4"><span role="img" aria-label="Hedef tahtası">🎯</span> Öğrenme Hedefleri</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Somatik müdahale tekniklerini uygulama</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Beden-zihin bağlantısını güçlendirme</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Güvenli dokunma protokollerini öğrenme</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Nefes teknikleriyle düzenleme sağlama</li>
+                            </ul>
+
+                            <h4 class="text-xl font-semibold text-blue-700 mb-4 mt-6"><span role="img" aria-label="Mikroskop">🔬</span> Pratik Uygulamalar</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li>• Beden tarama meditasyonları</li>
+                                <li>• Nefes çalışması uygulamaları</li>
+                                <li>• Grounding egzersizleri</li>
+                                <li>• Somatik deneyim teknikleri</li>
+                                <li>• Etik dokunma protokolleri</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 4 -->
+            <div class="bg-white rounded-xl shadow-lg mb-8 overflow-hidden">
+                <div class="module-card p-6 cursor-pointer">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Modül 4: Katartik Süreçler ve Duygusal Salınım</h3>
+                            <p class="text-gray-600">Güvenli duygusal salınım teknikleri (10 saat)</p>
+                        </div>
+                        <div class="text-2xl text-purple-600" id="icon4">+</div>
+                    </div>
+                </div>
+                <div class="accordion-content px-6 pb-6" id="module4">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold text-purple-700 mb-4"><span role="img" aria-label="Kitap yığını">📚</span> Konu Başlıkları</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Katartik süreçlerin psikolojik dinamikleri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Güvenli duygusal salınım protokolleri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Ağlama terapisi ve gözyaşının iyileştirici gücü</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Öfke salınımı ve agresyon yönetimi</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Keder çalışması ve yas süreci</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Kriz müdahale ve güvenlik protokolleri</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-green-700 mb-4"><span role="img" aria-label="Hedef tahtası">🎯</span> Öğrenme Hedefleri</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Güvenli katartik süreçler yönetme</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Duygusal yoğunluğu düzenleme</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Kriz durumlarında müdahale etme</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Farklı duygu türleriyle çalışma</li>
+                            </ul>
+
+                            <h4 class="text-xl font-semibold text-blue-700 mb-4 mt-6"><span role="img" aria-label="Mikroskop">🔬</span> Pratik Uygulamalar</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li>• Canlı demonstrasyonlar</li>
+                                <li>• Güvenli salınım teknikleri pratiği</li>
+                                <li>• Kriz senaryoları ve müdahale</li>
+                                <li>• Duygusal düzenleme egzersizleri</li>
+                                <li>• Süpervizyon altında uygulama</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 5 -->
+            <div class="bg-white rounded-xl shadow-lg mb-8 overflow-hidden">
+                <div class="module-card p-6 cursor-pointer">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Modül 5: Entegrasyon ve Süreç Yönetimi</h3>
+                            <p class="text-gray-600">Deneyim entegrasyonu ve takip süreçleri (4 saat)</p>
+                        </div>
+                        <div class="text-2xl text-purple-600" id="icon5">+</div>
+                    </div>
+                </div>
+                <div class="accordion-content px-6 pb-6" id="module5">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold text-purple-700 mb-4"><span role="img" aria-label="Kitap yığını">📚</span> Konu Başlıkları</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Entegrasyon sürecinin önemi ve aşamaları</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Deneyim işleme ve anlam yaratma</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Günlük yaşama entegrasyon teknikleri</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Takip seansları ve süreç değerlendirmesi</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Relaps önleme ve sürdürülebilirlik</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Öz-bakım ve terapist refahı</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-green-700 mb-4"><span role="img" aria-label="Hedef tahtası">🎯</span> Öğrenme Hedefleri</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Etkili entegrasyon süreçleri tasarlama</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Uzun vadeli takip planları oluşturma</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Sürdürülebilir değişim sağlama</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Terapist öz-bakımını uygulama</li>
+                            </ul>
+
+                            <h4 class="text-xl font-semibold text-blue-700 mb-4 mt-6"><span role="img" aria-label="Mikroskop">🔬</span> Pratik Uygulamalar</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li>• Entegrasyon seansı planlaması</li>
+                                <li>• Takip protokolleri geliştirme</li>
+                                <li>• Öz-bakım planı oluşturma</li>
+                                <li>• Vaka takip çalışmaları</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 6 -->
+            <div class="bg-white rounded-xl shadow-lg mb-8 overflow-hidden">
+                <div class="module-card p-6 cursor-pointer">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Modül 6: Etik, Hukuk ve Profesyonel Uygulama</h3>
+                            <p class="text-gray-600">Etik kurallar ve profesyonel standartlar (4 saat)</p>
+                        </div>
+                        <div class="text-2xl text-purple-600" id="icon6">+</div>
+                    </div>
+                </div>
+                <div class="accordion-content px-6 pb-6" id="module6">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold text-purple-700 mb-4"><span role="img" aria-label="Kitap yığını">📚</span> Konu Başlıkları</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Duygusal salınım terapisinde etik ilkeler</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> İnformed consent ve hasta hakları</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Sınırlar ve çifte ilişkiler</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Gizlilik ve mahremiyet korunması</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Hukuki sorumluluklar ve sigorta</li>
+                                <li class="flex items-start"><span class="text-purple-600 mr-2">•</span> Profesyonel gelişim ve süpervizyon</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold text-green-700 mb-4"><span role="img" aria-label="Hedef tahtası">🎯</span> Öğrenme Hedefleri</h4>
+                            <ul class="space-y-3 text-gray-700">
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Etik kuralları pratikte uygulama</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Hukuki sorumluluklarını bilme</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Profesyonel sınırları koruma</li>
+                                <li class="flex items-start"><span class="text-green-600 mr-2">✓</span> Sürekli gelişim planı oluşturma</li>
+                            </ul>
+
+                            <h4 class="text-xl font-semibold text-blue-700 mb-4 mt-6"><span role="img" aria-label="Mikroskop">🔬</span> Pratik Uygulamalar</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li>• Etik ikilem senaryoları</li>
+                                <li>• Informed consent formları hazırlama</li>
+                                <li>• Hukuki vaka analizleri</li>
+                                <li>• Profesyonel gelişim planlaması</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructors -->
+    <section id="egitmenler" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Uzman Eğitmen Kadrosu</h2>
+                <p class="text-xl text-gray-600">Alanında uzman, deneyimli eğitmenlerden öğrenin</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-purple-50 to-blue-50 p-8 rounded-2xl card-hover text-center">
+                    <div class="w-24 h-24 bg-purple-200 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl" role="img" aria-label="Erkek sağlık çalışanı">👨‍⚕️</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Dr. Ahmet Kaya</h3>
+                    <p class="text-purple-600 font-semibold mb-3">Baş Eğitmen - Psikiyatrist</p>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>• 15 yıl klinik deneyim</li>
+                        <li>• Travma uzmanı</li>
+                        <li>• 500+ terapi seansı</li>
+                        <li>• Uluslararası sertifikalar</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-teal-50 p-8 rounded-2xl card-hover text-center">
+                    <div class="w-24 h-24 bg-green-200 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl" role="img" aria-label="Kadın sağlık çalışanı">👩‍⚕️</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Dr. Elif Demir</h3>
+                    <p class="text-green-600 font-semibold mb-3">Somatik Terapi Uzmanı</p>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>• 12 yıl somatik terapi</li>
+                        <li>• Beden çalışması uzmanı</li>
+                        <li>• Yoga ve mindfulness eğitmeni</li>
+                        <li>• Holistik yaklaşım uzmanı</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-50 to-red-50 p-8 rounded-2xl card-hover text-center">
+                    <div class="w-24 h-24 bg-orange-200 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl" role="img" aria-label="Erkek öğrenci">👨‍🎓</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Prof. Dr. Mehmet Özkan</h3>
+                    <p class="text-orange-600 font-semibold mb-3">Akademik Danışman</p>
+                    <ul class="text-sm text-gray-700 space-y-1">
+                        <li>• 20 yıl akademik deneyim</li>
+                        <li>• 100+ bilimsel yayın</li>
+                        <li>• Psikoterapi araştırmacısı</li>
+                        <li>• Uluslararası konuşmacı</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="fiyatlar" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Eğitim Paketleri ve Fiyatlar</h2>
+                <p class="text-xl text-gray-600">Profesyonel gelişiminiz için uygun seçenekler</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl card-hover">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Temel Sertifikasyon</h3>
+                    <div class="text-4xl font-bold text-purple-600 mb-4">₺15.000</div>
+                    <ul class="space-y-3 text-gray-700 mb-8">
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> 40 saatlik kapsamlı eğitim</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Tüm modüller dahil</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Eğitim materyalleri</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Sertifikasyon sınavı</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> 6 ay online destek</li>
+                    </ul>
+                    <button class="w-full bg-purple-600 text-white py-3 rounded-full hover:bg-purple-700 transition">Kayıt Ol</button>
+                </div>
+
+                <div class="bg-gradient-to-br from-purple-100 to-blue-100 p-8 rounded-2xl card-hover border-4 border-purple-300 relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-purple-600 text-white px-4 py-2 rounded-full text-sm font-semibold">
+                        EN POPÜLER
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Uzman Sertifikasyon</h3>
+                    <div class="text-4xl font-bold text-purple-600 mb-4">₺22.000</div>
+                    <ul class="space-y-3 text-gray-700 mb-8">
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Temel paket + ek 20 saat</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Süpervizyon seansları</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Canlı vaka çalışmaları</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Mentörlük programı</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> 1 yıl sürekli destek</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Alumni ağı üyeliği</li>
+                    </ul>
+                    <button class="w-full bg-purple-600 text-white py-3 rounded-full hover:bg-purple-700 transition">Hemen Başla</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl card-hover">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Master Eğitmen</h3>
+                    <div class="text-4xl font-bold text-purple-600 mb-4">₺35.000</div>
+                    <ul class="space-y-3 text-gray-700 mb-8">
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Uzman paket + eğitmenlik</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Eğitmen sertifikasyonu</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> İş kurma rehberliği</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Pazarlama desteği</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Yaşam boyu destek</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2" role="img" aria-label="Onay işareti">✓</span> Franchise fırsatları</li>
+                    </ul>
+                    <button class="w-full bg-purple-600 text-white py-3 rounded-full hover:bg-purple-700 transition">Detaylı Bilgi</button>
+                </div>
+            </div>
+
+            <div class="text-center mt-8">
+                <p class="text-gray-600 mb-4"><span role="img" aria-label="Kredi kartı">💳</span> 12 aya varan taksit imkanları • <span role="img" aria-label="Mezuniyet kepi">🎓</span> Erken kayıt %20 indirim</p>
+                <div class="bg-yellow-100 border-l-4 border-yellow-400 p-4 rounded-lg inline-block">
+                    <p class="text-yellow-800 font-semibold"><span role="img" aria-label="Yüksek voltaj">⚡</span> Sınırlı Süre: İlk 20 kayıt %20 indirimli!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application -->
+    <section id="basvuru" class="py-16 bg-gradient-to-br from-purple-600 to-blue-700 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Eğitim Başvurusu</h2>
+                <p class="text-xl opacity-90">Profesyonel gelişim yolculuğunuza bugün başlayın</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6"><span role="img" aria-label="Pano">📋</span> Başvuru Süreci</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-white bg-opacity-20 rounded-full w-8 h-8 flex items-center justify-center mr-4 mt-1">
+                                <span class="text-sm font-bold">1</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Online Başvuru</h4>
+                                <p class="opacity-90">Başvuru formunu doldurun ve CV'nizi yükleyin</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-white bg-opacity-20 rounded-full w-8 h-8 flex items-center justify-center mr-4 mt-1">
+                                <span class="text-sm font-bold">2</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Ön Değerlendirme</h4>
+                                <p class="opacity-90">Eğitim koordinatörümüzle 30 dakikalık görüşme</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-white bg-opacity-20 rounded-full w-8 h-8 flex items-center justify-center mr-4 mt-1">
+                                <span class="text-sm font-bold">3</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Kayıt ve Ödeme</h4>
+                                <p class="opacity-90">Uygun paket seçimi ve ödeme planı belirleme</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="bg-white bg-opacity-20 rounded-full w-8 h-8 flex items-center justify-center mr-4 mt-1">
+                                <span class="text-sm font-bold">4</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Eğitime Başlama</h4>
+                                <p class="opacity-90">Ön hazırlık materyalleri ve eğitim takvimi</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 bg-white bg-opacity-10 p-6 rounded-lg">
+                        <h4 class="font-semibold mb-3"><span role="img" aria-label="Telefon ahizesi">📞</span> Hızlı İletişim</h4>
+                        <div class="space-y-2 text-sm">
+                            <p><span role="img" aria-label="Mobil telefon">📱</span> WhatsApp: +90 555 987 65 43</p>
+                            <p><span role="img" aria-label="E-posta zarfı">✉️</span> E-posta: egitim@duygusalsalinim.com</p>
+                            <p><span role="img" aria-label="Saat">🕐</span> Danışma Hattı: 09:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white bg-opacity-10 p-8 rounded-2xl">
+                    <h3 class="text-2xl font-bold mb-6"><span role="img" aria-label="Roket">🚀</span> Hızlı Başvuru Formu</h3>
+                    <form class="space-y-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="ad" class="sr-only">Adınız</label>
+                                <input type="text" id="ad" name="ad" placeholder="Adınız" class="w-full p-3 rounded-lg bg-white bg-opacity-20 placeholder-white placeholder-opacity-70 text-white border border-white border-opacity-30">
+                            </div>
+                            <div>
+                                <label for="soyad" class="sr-only">Soyadınız</label>
+                                <input type="text" id="soyad" name="soyad" placeholder="Soyadınız" class="w-full p-3 rounded-lg bg-white bg-opacity-20 placeholder-white placeholder-opacity-70 text-white border border-white border-opacity-30">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="email" class="sr-only">E-posta Adresiniz</label>
+                            <input type="email" id="email" name="email" placeholder="E-posta Adresiniz" class="w-full p-3 rounded-lg bg-white bg-opacity-20 placeholder-white placeholder-opacity-70 text-white border border-white border-opacity-30">
+                        </div>
+                        <div>
+                            <label for="tel" class="sr-only">Telefon Numaranız</label>
+                            <input type="tel" id="tel" name="tel" placeholder="Telefon Numaranız" class="w-full p-3 rounded-lg bg-white bg-opacity-20 placeholder-white placeholder-opacity-70 text-white border border-white border-opacity-30">
+                        </div>
+                        <div>
+                            <label for="meslek" class="sr-only">Mesleğinizi Seçin</label>
+                            <select id="meslek" name="meslek" class="w-full p-3 rounded-lg bg-white bg-opacity-20 text-white border border-white border-opacity-30">
+                                <option value="" class="text-black">Mesleğinizi Seçin</option>
+                                <option value="psikolog" class="text-black">Psikolog</option>
+                                <option value="psikiyatrist" class="text-black">Psikiyatrist</option>
+                                <option value="sosyal-hizmet" class="text-black">Sosyal Hizmet Uzmanı</option>
+                                <option value="danısman" class="text-black">Psikolojik Danışman</option>
+                                <option value="diger" class="text-black">Diğer</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="paket" class="sr-only">Tercih Ettiğiniz Paket</label>
+                            <select id="paket" name="paket" class="w-full p-3 rounded-lg bg-white bg-opacity-20 text-white border border-white border-opacity-30">
+                                <option value="" class="text-black">Tercih Ettiğiniz Paket</option>
+                                <option value="temel" class="text-black">Temel Sertifikasyon</option>
+                                <option value="uzman" class="text-black">Uzman Sertifikasyon</option>
+                                <option value="master" class="text-black">Master Eğitmen</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="deneyim" class="sr-only">Deneyiminiz ve beklentileriniz hakkında kısa bilgi</label>
+                            <textarea id="deneyim" name="deneyim" placeholder="Deneyiminiz ve beklentileriniz hakkında kısa bilgi" rows="4" class="w-full p-3 rounded-lg bg-white bg-opacity-20 placeholder-white placeholder-opacity-70 text-white border border-white border-opacity-30"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-yellow-400 text-purple-900 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">
+                            <span role="img" aria-label="Mezuniyet kepi">🎓</span> Başvurumu Gönder
+                        </button>
+                    </form>
+                    <p class="text-sm opacity-80 mt-4">* 24 saat içinde size dönüş yapacağız</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold text-purple-400 mb-4"><span role="img" aria-label="Mezuniyet kepi">🎓</span> DST Akademisi</div>
+                    <p class="text-gray-300 mb-4">Duygusal Salınım Terapisi alanında Türkiye'nin öncü eğitim kurumu</p>
+                    <div class="flex space-x-4">
+                        <span class="text-2xl" role="img" aria-label="E-posta zarfı">📧</span>
+                        <span class="text-2xl" role="img" aria-label="Mobil telefon">📱</span>
+                        <span class="text-2xl" role="img" aria-label="Küre">🌐</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Eğitim Programları</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>Temel Sertifikasyon</li>
+                        <li>Uzman Sertifikasyon</li>
+                        <li>Master Eğitmen</li>
+                        <li>Sürekli Eğitim</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Destek</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>SSS</li>
+                        <li>Teknik Destek</li>
+                        <li>Alumni Ağı</li>
+                        <li>Kariyer Rehberliği</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">İletişim</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>📍 Nişantaşı, İstanbul</li>
+                        <li>📞 +90 555 987 65 43</li>
+                        <li>✉️ egitim@duygusalsalinim.com</li>
+                        <li>🕐 Pzt-Cmt: 09:00-18:00</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 pt-8 mt-8 text-center">
+                <p class="text-gray-400">© 2024 Duygusal Salınım Terapisi Akademisi. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>
